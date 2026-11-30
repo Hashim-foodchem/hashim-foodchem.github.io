@@ -1,0 +1,48 @@
+<section class="hero">
+  <p class="hero-eyebrow">Mahmood Hashim, PhD</p>
+  <div class="hero-title">Food Science, Research &amp; Innovation</div>
+  <p class="hero-sub">Exploring food proteins, structure, processing and sustainable ingredient innovation.</p>
+
+  <div class="hero-buttons">
+    <a href="{{ '/about/' | relative_url }}">About Me</a>
+    <a href="{{ '/publications/' | relative_url }}">Publications</a>
+    <a href="{{ '/categories/research/' | relative_url }}">Research Insights</a>
+  </div>
+
+  <hr>
+
+  <p class="hero-label">Featured research and educational articles</p>
+  {% assign featured = site.posts | where: 'featured', 'true' %}
+  {% for post in featured limit: 3 %}
+    <a class="hero-card" href="{{ post.url | relative_url }}">
+      <strong>{{ post.title }}</strong>
+      <span>{{ post.description }}</span>
+    </a>
+  {% endfor %}
+
+  <a class="hero-down" href="#post-list" aria-label="Scroll to latest posts">&#8595;</a>
+</section>
+
+<style>
+  .hero { background:#10293a; color:#fff; border-radius:16px; padding:28px 32px 36px;
+          margin-bottom:2.5rem; position:relative; }
+  .hero a { text-decoration:none !important; border-bottom:none !important; }
+  .hero-eyebrow { color:#5fd6c4; font-weight:700; font-size:.8rem; letter-spacing:.04em;
+                  text-transform:uppercase; margin:0 0 .6rem; }
+  .hero-title { font-size:1.7rem; font-weight:700; line-height:1.25; margin-bottom:.6rem; }
+  .hero-sub { color:#dbe7ee; margin:0 0 1.2rem; }
+  .hero-buttons { display:flex; flex-wrap:wrap; gap:.6rem; }
+  .hero-buttons a { color:#fff !important; border:1px solid rgba(255,255,255,.45);
+                    border-radius:10px; padding:.35rem .8rem; font-size:.85rem; }
+  .hero-buttons a:hover { background:rgba(255,255,255,.12); }
+  .hero hr { border-color:rgba(255,255,255,.2); margin:1.6rem 0 1rem; opacity:1; }
+  .hero-label { color:#5fd6c4; font-size:.75rem; letter-spacing:.05em;
+                text-transform:uppercase; margin:0 0 .8rem; }
+  .hero-card { display:block; background:#fff; border-radius:10px; padding:.8rem 1rem;
+               margin-bottom:.6rem; color:#10293a !important; }
+  .hero-card strong { display:block; font-size:1rem; }
+  .hero-card span { display:block; color:#5b6b78; font-size:.8rem; margin-top:.2rem; }
+  .hero-down { position:absolute; left:50%; bottom:-16px; transform:translateX(-50%);
+               width:32px; height:32px; line-height:30px; text-align:center; border-radius:50%;
+               background:#fff; color:#10293a !important; box-shadow:0 2px 6px rgba(0,0,0,.25); }
+</style>
