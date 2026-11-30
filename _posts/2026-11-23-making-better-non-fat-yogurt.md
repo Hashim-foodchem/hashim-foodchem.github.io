@@ -6,6 +6,8 @@ tags: [dairy proteins, protein functionality, gelation]
 image:
   path: /assets/img/posts/yogurt-preview.png
   alt: Yogurt gel network and water-holding capacity of non-fat yogurt with and without WPI
+  description: Understanding whey protein functionality and food texture
+featured: true
 ---
 
 Yogurt is one of the most widely consumed fermented dairy products. Its creamy texture, pleasant acidity, and nutritional value make it a popular part of many diets. However, producing a high-quality non-fat yogurt is not as simple as removing fat from milk.
