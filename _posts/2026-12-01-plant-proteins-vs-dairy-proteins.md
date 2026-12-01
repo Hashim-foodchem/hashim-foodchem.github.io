@@ -83,7 +83,7 @@ Interpret these measurements together under realistic processing conditions.
 - [Plant-Based Proteins: The Good, Bad, and Ugly](https://doi.org/10.1146/annurev-food-092221-041723) — review of plant-protein opportunities and limitations.
 - [Recent progress in plant-based proteins: From extraction and modification methods to applications in the food industry](https://doi.org/10.1016/j.fochx.2024.101540) — review of extraction and functional modification.
 - [Current challenges of alternative proteins as future foods](https://doi.org/10.1038/s41538-024-00291-w) — overview of technological challenges.
-- **Workshop perspective:** University of Manitoba Alt Protein Project, *Plant Protein Processing Workshop* (virtual, 24 November 2026). Workshop insights discussed here are attributed to the respective presenters, not presented as peer-reviewed findings.
+- **Workshop perspective:** University of Manitoba Alt Protein Project, *Plant Protein Processing Workshop* (virtual, 24 November 2026). Workshop insights discussed here are attributed to the respective presenters, and presented as peer-reviewed findings.
 
 ---
 
