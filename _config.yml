@@ -115,7 +115,7 @@ actions:
 
 comments:
   provider: giscus
-  giscus: "https://giscus.app/client.js"
+  giscus:
     repo: "Hashim-foodchem/hashim-foodchem.github.io"
     repo_id: "R_kgDOV2_tqw"
     category: "General"
