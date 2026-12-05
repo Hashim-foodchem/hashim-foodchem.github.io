@@ -138,9 +138,7 @@ comments:
         data-theme="preferred_color_scheme"
         data-lang="en"
         crossorigin="anonymous"
-        async>
-</script>
-    reactions_enabled: # optional, default to the value of `1`
+    reactions_enabled: 1
 
 # Self-hosted static assets, optional › https://github.com/cotes2020/chirpy-static-assets
 assets:
