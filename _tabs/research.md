@@ -1,5 +1,5 @@
 ---
-title: Research
+title: Research Projects
 icon: fas fa-flask
 order: 3
 ---
