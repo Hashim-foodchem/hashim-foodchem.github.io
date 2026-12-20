@@ -24,11 +24,11 @@ My research covers food protein functionality, dairy and plant-based foods, ferm
 
 *Research focus:* Investigates an encapsulation approach for improving the delivery and release behavior of black carrot bioactive compounds.
 
-**Abd-Alrahman, A. M., Ramadan, M. M., Maraay, M. F., Salem, R., Saleh, F. M., & Hashim, M. A. (2024). Production of natural flavor compounds using *Bacillus subtilis*-fermented soybean meal extract and their biological potential: A comprehensive in vitro study. *Frontiers in Nutrition, 10*, 1280209. [DOI](https://doi.org/10.3389/fnut.2023.1280209)
+**Abd-Alrahman, A. M., Ramadan, M. M., Maraay, M. F., Salem, R., Saleh, F. M., & Hashim, M. A. (2024).** Production of natural flavor compounds using *Bacillus subtilis*-fermented soybean meal extract and their biological potential: A comprehensive in vitro study. *Frontiers in Nutrition, 10*, 1280209. [DOI](https://doi.org/10.3389/fnut.2023.1280209)
 
 *Research focus:* Examines flavor-related compounds and biological activity associated with fermented soybean meal extracts.
 
-**Mohammed, D. M., El-Messery, T. M., Baranenko, D. A., Hashim, M. A., & Tyutkov, N. (2024). Effect of *Spirulina maxima* microcapsules to mitigate testicular toxicity induced by cadmium in rats: Optimization of in vitro release behavior in the milk beverage. *Journal of Functional Foods, 112*, 105938. [DOI](https://doi.org/10.1016/j.jff.2023.105938)
+**Mohammed, D. M., El-Messery, T. M., Baranenko, D. A., Hashim, M. A., & Tyutkov, N. (2024).** Effect of *Spirulina maxima* microcapsules to mitigate testicular toxicity induced by cadmium in rats: Optimization of in vitro release behavior in the milk beverage. *Journal of Functional Foods, 112*, 105938. [DOI](https://doi.org/10.1016/j.jff.2023.105938)
 
 *Research focus:* Studies microencapsulated *Spirulina* ingredients, release behavior in a milk beverage, and outcomes in an animal model.
 
@@ -46,7 +46,7 @@ My research covers food protein functionality, dairy and plant-based foods, ferm
 
 ### 2021
 
-**Hashim, M. A., Nadtochii, L. A., Muradova, M. B., Proskura, A. V., & Alsaleem, K. A. (2021). Non-fat yogurt fortified with whey protein isolate: Physicochemical, rheological, and microstructural properties. *Foods, 10*(8), 1762. [DOI](https://doi.org/10.3390/foods10081762)
+**Hashim, M. A., Nadtochii, L. A., Muradova, M. B., Proskura, A. V., & Alsaleem, K. A. (2021).** Non-fat yogurt fortified with whey protein isolate: Physicochemical, rheological, and microstructural properties. *Foods, 10*(8), 1762. [DOI](https://doi.org/10.3390/foods10081762)
 
 *Research focus:* Evaluates how whey protein isolate influences the water retention, texture, flow behavior, and microstructure of non-fat yogurt. See also my [research explanation](/posts/making-better-non-fat-yogurt/).
 
