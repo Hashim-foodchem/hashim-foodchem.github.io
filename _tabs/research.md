@@ -38,7 +38,6 @@ This research formed an important foundation for my subsequent work on **protein
 
 **Research discussion:** [Making Better Non-Fat Yogurt](/posts/making-better-non-fat-yogurt/)
 
----
 
 ## 2. Date-Seed Valorization and Bioactive Encapsulation
 
