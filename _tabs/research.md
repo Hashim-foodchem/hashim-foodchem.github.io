@@ -67,7 +67,7 @@ The projects presented here highlight selected areas of my research and their re
   </div>
 
 </div>
-``
+
 ## 1. Whey Protein Valorization and Dairy Product Functionality
 {: #whey-project }
 
