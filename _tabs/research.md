@@ -68,26 +68,44 @@ The projects presented here highlight selected areas of my research and their re
 
 </div>
 
-## 1. Whey Protein Valorization and Dairy Product Functionality
-{: #whey-project }
+<h2>Explore My Research</h2>
 
-*Dairy co-products · Protein functionality · Food structure · Dairy innovation*
+<div class="row row-cols-1 row-cols-md-2 g-3 mb-4">
 
-![Whey protein valorization: from dairy co-products to functional food ingredients and non-fat yogurt](/assets/img/research/whey_protein_valorization_infographic.png)
+  <div class="col">
+    <a href="/research/whey-protein/"
+       class="card h-100 text-decoration-none">
+      <img
+        src="/assets/img/research/whey_protein_valorization_infographic.png"
+        class="card-img-top"
+        alt="Whey protein valorization"
+        style="height:220px;object-fit:contain;padding:10px;">
+      <div class="card-body">
+        <h3 class="h5">Whey Protein Valorization</h3>
+        <p>Dairy side streams, protein functionality
+        and value-added food products.</p>
+      </div>
+    </a>
+  </div>
 
-*Figure 1. Conceptual overview of whey protein valorization and its role in dairy product functionality.*
+  <div class="col">
+    <a href="/research/date-seed-bioactives/"
+       class="card h-100 text-decoration-none">
+      <img
+        src="/assets/img/research/Conceptual%20overview%20of%20date-seed%20valorization.png"
+        class="card-img-top"
+        alt="Date-seed bioactive encapsulation"
+        style="height:220px;object-fit:contain;padding:10px;">
+      <div class="card-body">
+        <h3 class="h5">Date-Seed Bioactives</h3>
+        <p>Phenolic recovery, liposomal encapsulation
+        and functional food development.</p>
+      </div>
+    </a>
+  </div>
 
-Whey, a co-product of cheese manufacturing, represents a valuable source of proteins with nutritional and technological potential. Its utilization in food applications offers opportunities to create value from dairy-processing streams while developing products with desirable functional properties.
+</div>
 
-My research interest in whey proteins began during my master's studies, when I explored opportunities to utilize whey-derived ingredients in dairy products. This work developed into a broader interest in how protein functionality can contribute to food structure, stability, texture, and product quality.
-
-One application of this research was the development of non-fat yogurt fortified with whey protein isolate, demonstrating the relevance of whey-derived ingredients in dairy product functionality.
-
-This research formed an important foundation for my subsequent work on **protein interactions, food structure, rheology, and ingredient functionality**, while reinforcing my interest in converting food-processing co-products into valuable ingredients.
-
-**Selected publication:** [Non-Fat Yogurt Fortified with Whey Protein Isolate — *Foods* (2021)](https://doi.org/10.3390/foods10081762)
-
-**Research discussion:** [Making Better Non-Fat Yogurt](/posts/making-better-non-fat-yogurt/)
 
 
 
