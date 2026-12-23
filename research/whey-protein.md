@@ -1,5 +1,3 @@
-
-
 ---
 layout: page
 title: "Whey Protein Valorization"
