@@ -40,10 +40,13 @@ This research formed an important foundation for my subsequent work on **protein
 
 ---
 
-
 ## 2. Date-Seed Valorization and Bioactive Encapsulation
 
 **Research areas:** Agro-food side-stream valorization | Bioactive compounds | Encapsulation technologies | Functional food innovation
+
+![Date-seed valorization through phenolic extraction, chitosan-coated liposomes and functional yogurt](/assets/img/research/Conceptual%20overview%20of%20date-seed%20valorization.png)
+
+*Figure 2. Conceptual overview of date-seed valorization, from phenolic extraction to liposomal encapsulation and functional food applications. Based on [Hashim et al. (2022)](https://doi.org/10.3389/fnut.2022.1051050).*
 
 Date seeds, a major side stream of date processing, represent an underutilized source of valuable bioactive compounds, particularly phenolic compounds with antioxidant potential. Their recovery and utilization offer opportunities to reduce food-processing waste while developing value-added functional ingredients.
 
