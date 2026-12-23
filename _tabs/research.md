@@ -41,3 +41,21 @@ This research formed an important foundation for my subsequent work on **protein
 ---
 
 *Further research projects, including date-seed bioactives, wheat-bran ice-structuring proteins, and alternative proteins, will be added to this page.*
+
+## 2. Date-Seed Valorization and Bioactive Encapsulation
+
+**Research areas:** Agro-food side-stream valorization | Bioactive compounds | Encapsulation technologies | Functional food innovation
+
+Date seeds, a major side stream of date processing, represent an underutilized source of valuable bioactive compounds, particularly phenolic compounds with antioxidant potential. Their recovery and utilization offer opportunities to reduce food-processing waste while developing value-added functional ingredients.
+
+During my doctoral research, I explored the transformation of date seeds into functional ingredients through the recovery of phenolic compounds and the development of protective encapsulation systems.
+
+A central focus of this work was the application of **liposomal encapsulation**, including the development of chitosan-coated, two-layer liposomes to protect bioactive compounds and influence their release during gastrointestinal digestion.
+
+The research also extended beyond ingredient preparation to food application, using yogurt as a model for incorporating the encapsulated compounds into a dairy product.
+
+This project reflects my interest in connecting **sustainable resource utilization, bioactive ingredient delivery, and functional food development**, while emphasizing the importance of ingredient stability and bioaccessibility.
+
+**Selected publication:** [Encapsulation of Bioactive Compounds Extracted from Date Palm Seeds and Their Use in Functional Food — *Frontiers in Nutrition* (2022)](https://doi.org/10.3389/fnut.2022.1051050)
+
+**Related research discussion:** [From Date Seeds to Functional Yogurt: Why Two-Layer Liposomes Were So Promising](/posts/date-seed-liposomes-yogurt/)
