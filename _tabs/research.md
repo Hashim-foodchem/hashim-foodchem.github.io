@@ -58,7 +58,6 @@ The projects presented here highlight selected areas of my research and their re
 
 
 
-
 ## 2. Date-Seed Valorization and Bioactive Encapsulation
 {: #date-seed-project }
 
