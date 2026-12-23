@@ -16,7 +16,7 @@ These activities are connected by a common scientific approach: **understanding 
 
 The projects presented here highlight selected areas of my research and their relevance to food science and sustainable ingredient development. Experimental details, results, and supporting evidence can be found in my [publications](/publications/) and related articles.
 
----
+
 
 <h2>Explore My Research</h2>
 
