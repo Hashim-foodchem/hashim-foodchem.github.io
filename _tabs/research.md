@@ -40,7 +40,6 @@ This research formed an important foundation for my subsequent work on **protein
 
 ---
 
-*Further research projects, including date-seed bioactives, wheat-bran ice-structuring proteins, and alternative proteins, will be added to this page.*
 
 ## 2. Date-Seed Valorization and Bioactive Encapsulation
 
