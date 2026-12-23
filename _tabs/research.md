@@ -18,7 +18,58 @@ The projects presented here highlight selected areas of my research and their re
 
 ---
 
+<h2>Explore My Research</h2>
+
+<div class="row row-cols-1 row-cols-md-2 g-3 mb-4">
+
+  <div class="col">
+    <div class="card h-100">
+      <a href="#whey-project">
+        <img
+          src="/assets/img/research/whey_protein_valorization_infographic.png"
+          class="card-img-top"
+          alt="Whey protein valorization pathways"
+          style="width:100%;height:210px;object-fit:contain;padding:8px;"
+        >
+      </a>
+      <div class="card-body">
+        <h3 class="h5 card-title">
+          <a href="#whey-project">Whey Protein Valorization</a>
+        </h3>
+        <p class="card-text">
+          Dairy side-stream valorization, protein functionality,
+          and value-added dairy products.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100">
+      <a href="#date-seed-project">
+        <img
+          src="/assets/img/research/Conceptual%20overview%20of%20date-seed%20valorization.png"
+          class="card-img-top"
+          alt="Date-seed phenolic extraction and liposomal encapsulation"
+          style="width:100%;height:210px;object-fit:contain;padding:8px;"
+        >
+      </a>
+      <div class="card-body">
+        <h3 class="h5 card-title">
+          <a href="#date-seed-project">Date-Seed Bioactives</a>
+        </h3>
+        <p class="card-text">
+          Sustainable recovery of phenolics, liposomal
+          encapsulation, and functional food development.
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
+``
 ## 1. Whey Protein Valorization and Dairy Product Functionality
+{: #whey-project }
 
 *Dairy co-products · Protein functionality · Food structure · Dairy innovation*
 
@@ -39,7 +90,10 @@ This research formed an important foundation for my subsequent work on **protein
 **Research discussion:** [Making Better Non-Fat Yogurt](/posts/making-better-non-fat-yogurt/)
 
 
+
 ## 2. Date-Seed Valorization and Bioactive Encapsulation
+{: #date-seed-project }
+
 
 **Research areas:** Agro-food side-stream valorization | Bioactive compounds | Encapsulation technologies | Functional food innovation
 
