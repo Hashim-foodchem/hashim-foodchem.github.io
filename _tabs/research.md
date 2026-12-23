@@ -22,6 +22,10 @@ The projects presented here highlight selected areas of my research and their re
 
 *Dairy co-products · Protein functionality · Food structure · Dairy innovation*
 
+![Whey protein valorization: from dairy co-products to functional food ingredients and non-fat yogurt](/assets/img/research/whey_protein_valorization_infographic.png)
+
+*Figure 1. Conceptual overview of whey protein valorization and its role in dairy product functionality.*
+
 Whey, a co-product of cheese manufacturing, represents a valuable source of proteins with nutritional and technological potential. Its utilization in food applications offers opportunities to create value from dairy-processing streams while developing products with desirable functional properties.
 
 My research interest in whey proteins began during my master's studies, when I explored opportunities to utilize whey-derived ingredients in dairy products. This work developed into a broader interest in how protein functionality can contribute to food structure, stability, texture, and product quality.
